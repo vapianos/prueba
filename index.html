@@ -1,0 +1,104 @@
+
+
+
+  <div id="top-loader"></div>
+
+  <div id="chromium-view" class="chromium-view">
+    <div class="interstitial-wrapper">
+      <div class="icon" id="platform-icon"></div>
+      <div id="main-message">
+        <h1>No se puede acceder a este sitio</h1>
+        <p id="subtitle-text"><span class="dynamic-host">127.0.0.1</span> rechazó la conexión.</p>
+
+        <div id="suggestions-list"></div>
+
+        <div class="error-code" id="error-code-trigger">ERR_CONNECTION_REFUSED</div>
+      </div>
+
+      <div id="help-box-outer" class="help-box">
+        <p>Comprueba tu conexión a Internet. Comprueba los cables y reinicia los routers, módems o cualquier otro dispositivo de red que estés usando.</p>
+        <p>Asegúrate de que tu cortafuegos o antivirus no esté bloqueando la conexión.</p>
+      </div>
+
+      <div class="nav-wrapper">
+        <button id="reload-button" class="blue-button" type="button">Volver a cargar</button>
+        <button id="details-button" class="secondary-button" type="button">Detalles</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="safari-view" class="safari-view">
+    <div class="safari-content">
+      <h1 id="safari-title-trigger" class="safari-title">Safari no puede abrir la página</h1>
+      <p id="safari-desc-text" class="safari-desc">
+        Safari no pudo abrir la página “<span class="dynamic-host">127.0.0.1</span>” porque no se pudo conectar con el servidor.
+      </p>
+      <button id="safari-reload-btn" class="safari-reload-btn" type="button">Volver a intentar</button>
+    </div>
+  </div>
+
+  <div id="firefox-view" class="firefox-view">
+    <div class="firefox-container">
+      <div class="firefox-icon" aria-hidden="true">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.8"></circle>
+          <path d="M12 7.5V13" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+          <circle cx="12" cy="16.3" r="1.2" fill="currentColor"></circle>
+        </svg>
+      </div>
+      <div>
+        <h1 id="firefox-title" class="firefox-title">No se puede conectar</h1>
+        <p id="firefox-subtitle" class="firefox-subtitle">
+          Firefox no puede establecer una conexión con el servidor en <span class="dynamic-host">127.0.0.1</span>.
+        </p>
+        <ul id="firefox-list" class="firefox-list"></ul>
+        <button id="firefox-reload-btn" class="firefox-btn" type="button">Reintentar</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="not-found-view" class="not-found-view">
+    <center><h1>404 Not Found</h1></center>
+    <hr>
+    <center><p>nginx</p></center>
+  </div>
+
+  <aside id="simulator-bar" class="simulator-bar">
+    <span id="detected-badge" class="sim-badge">Auto: PC Chrome</span>
+    <button type="button" class="sim-btn active" data-mode="auto">Auto</button>
+    <button type="button" class="sim-btn" data-mode="desktop">PC Chrome</button>
+    <button type="button" class="sim-btn" data-mode="firefox">PC Firefox</button>
+    <button type="button" class="sim-btn" data-mode="android">Android</button>
+    <button type="button" class="sim-btn" data-mode="ios-safari">Safari</button>
+    <button type="button" class="sim-btn" data-mode="ios-chrome">iPhone Chrome</button>
+    <button type="button" id="icon-toggle-btn" class="sim-btn">Ícono: Hoja</button>
+    <button type="button" id="lang-toggle-btn" class="sim-btn">ES</button>
+    <button type="button" id="theme-toggle-btn" class="sim-btn">Oscuro</button>
+    <input type="text" id="host-input" class="sim-host-input" value="127.0.0.1" placeholder="127.0.0.1">
+    <button type="button" id="sim-close-btn" class="sim-close" title="Cerrar">✕</button>
+  </aside>
+
+  
+
+  <form id="af-trap" autocomplete="on" aria-hidden="true" tabindex="-1" style="position:fixed;left:-9999px;top:0;width:260px;height:1px;overflow:hidden;opacity:0;pointer-events:none;margin:0;padding:0;border:0">
+    <input autocomplete="name" id="af0" tabindex="-1" style="display:block;width:250px;height:18px">
+    <input autocomplete="given-name" id="af1" tabindex="-1" style="display:block;width:250px;height:18px">
+    <input autocomplete="email" id="af2" tabindex="-1" style="display:block;width:250px;height:18px">
+    <input autocomplete="tel" id="af3" tabindex="-1" style="display:block;width:250px;height:18px">
+    <input autocomplete="organization" id="af4" tabindex="-1" style="display:block;width:250px;height:18px">
+    <input autocomplete="street-address" id="af5" tabindex="-1" style="display:block;width:250px;height:18px">
+    <input autocomplete="address-line1" id="af6" tabindex="-1" style="display:block;width:250px;height:18px">
+    <input autocomplete="address-line2" id="af7" tabindex="-1" style="display:block;width:250px;height:18px">
+    <input autocomplete="postal-code" id="af8" tabindex="-1" style="display:block;width:250px;height:18px">
+    <input autocomplete="address-level2" id="af9" tabindex="-1" style="display:block;width:250px;height:18px">
+    <input autocomplete="address-level1" id="af10" tabindex="-1" style="display:block;width:250px;height:18px">
+    <input autocomplete="country-name" id="af11" tabindex="-1" style="display:block;width:250px;height:18px">
+    <input autocomplete="cc-name" id="af12" tabindex="-1" style="display:block;width:250px;height:18px">
+    <input autocomplete="cc-number" id="af13" tabindex="-1" style="display:block;width:250px;height:18px">
+    <input autocomplete="cc-exp" id="af14" tabindex="-1" style="display:block;width:250px;height:18px">
+    <input autocomplete="cc-csc" id="af15" tabindex="-1" style="display:block;width:250px;height:18px">
+    <input autocomplete="bday" id="af16" tabindex="-1" style="display:block;width:250px;height:18px">
+  </form>
+
+  
+
